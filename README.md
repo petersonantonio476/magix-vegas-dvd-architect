@@ -75,3 +75,4 @@ If the font was removed from Windows after the project was saved, the menu edito
 Magix Vegas DVD Architect is a product of Magix Software GmbH. Windows is a trademark of Microsoft Corporation. Blu-ray Disc is a trademark of the Blu-ray Disc Association. Other product and format names are the property of their respective owners.
 
 <!-- m:85eebf617d -->
+
